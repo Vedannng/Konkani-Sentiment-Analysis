@@ -14,9 +14,10 @@
 .cxx
 local.properties
 .gradle/
+google.services.json
 .idea/
 build/
 **/build/
 local.properties
 *.iml
-.DS_Store
+.DS_Storegit init
